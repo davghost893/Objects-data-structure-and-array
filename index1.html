@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Pop and join Method</title>
+</head>
+
+<body>
+    <p id="myjoin"></p>
+    <p id="firstpop"></p>
+    <p id="secondpop"></p>
+    <script>
+        var fruits = ["cucumber", "Orange", "Pineappe", "Cherry"];
+        document.getElementById("myjoin").innerHTML = fruits.join(" * ");
+
+        document.getElementById("firstpop").innerHTML = fruits;
+        fruits.pop();
+        document.getElementById("secondpop").innerHTML = fruits;
+
+
+    </script>
+</body>
+
+</html>
